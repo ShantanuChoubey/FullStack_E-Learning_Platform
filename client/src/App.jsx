@@ -11,10 +11,12 @@ import Dashboard from './pages/educator/Dashboard'
 import AddCourse from './pages/educator/AddCourse'
 import MyCourse from './pages/educator/MyCourse'
 import StudentsEnrolled from './pages/educator/StudentsEnrolled'
+import Navbar from './components/student/Navbar'
 
 const App = () => {
   return (
-    <div>
+    <div className='text-default min-h-screen bg-white'>
+      <Navbar/>
       <Routes>
         <Route path='/' element={<Home/>}/>
         <Route path='/course-list' element={<CourseList/>}/>
@@ -25,7 +27,7 @@ const App = () => {
         <Route path='/loading/:path' element={<Loading/>}/>
         <Route path='/educator' element={<Educator/>}>
         <Route path='/player/:courseId' element={<Player/>}/>
-            <Route path='educator' element={<Dashboard/>}/>
+            <Route path='/educator' element={<Dashboard/>}/>
             <Route path='add-course' element={<AddCourse/>}/>
             <Route path='my-course' element={<MyCourse/>}/>
             <Route path='student-enrolled' element={<StudentsEnrolled/>}/>
