@@ -4,7 +4,7 @@ import Home from './pages/students/Home'
 import CourseList from './pages/students/CourseList'
 import CourseDetails from './pages/students/CourseDetails'
 import MyEnrollments from './pages/students/MyEnrollments'
-import Player from './pages/students/player'
+import Player from './pages/students/Player'
 import Loading from './components/student/Loading'
 import Educator from './pages/educator/Educator'
 import Dashboard from './pages/educator/Dashboard'
@@ -26,8 +26,7 @@ const App = () => {
         <Route path='/player/:courseId' element={<Player/>}/>
         <Route path='/loading/:path' element={<Loading/>}/>
         <Route path='/educator' element={<Educator/>}>
-        <Route path='/player/:courseId' element={<Player/>}/>
-            <Route path='/educator' element={<Dashboard/>}/>
+            <Route index element={<Dashboard/>}/>
             <Route path='add-course' element={<AddCourse/>}/>
             <Route path='my-course' element={<MyCourse/>}/>
             <Route path='student-enrolled' element={<StudentsEnrolled/>}/>
