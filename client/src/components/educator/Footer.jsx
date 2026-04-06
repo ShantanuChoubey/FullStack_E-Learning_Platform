@@ -1,11 +1,9 @@
-import React from 'react'
-
 const Footer = () => {
-  return (
-    <div>
-<h1>Edu Footer</h1>
-    </div>
-  )
+    return (
+        <footer className='border-t border-gray-200 py-4 text-center text-xs text-gray-400'>
+            © {new Date().getFullYear()} EDUERA — A QuadTech Service
+        </footer>
+    )
 }
 
 export default Footer
